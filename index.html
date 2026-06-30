@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bilal Fraiha — Podcaster · Interviewer · Cultural Architect</title>
+  <meta name="description" content="Portfolio of Bilal Fraiha — Morocco's pioneering podcaster, street interviewer, and cultural architect behind Dekka Podcast and StrongHive.">
+  <link rel="stylesheet" href="styles.css?v=1.7">
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader-wrap" id="loader">
+  <span class="loader-text">BILAL FRAIHA</span>
+</div>
+
+<!-- Custom Cursor -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- Nav -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">BF.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#shows">Shows</a></li>
+    <li><a href="#circle">Circle</a></li>
+    <li><a href="#stronghive">StrongHive</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">&#9776;</button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">About</a>
+  <a href="#journey" onclick="closeMobile()">Journey</a>
+  <a href="#shows" onclick="closeMobile()">Shows</a>
+  <a href="#circle" onclick="closeMobile()">Circle</a>
+  <a href="#stronghive" onclick="closeMobile()">StrongHive</a>
+  <a href="#contact" onclick="closeMobile()">Contact</a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+  <div class="hero-bg"><img src="4.png" alt="Bilal Fraiha"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-grain"></div>
+  <div class="hero-content">
+    <span class="hero-tag">Podcaster · Interviewer · Cultural Architect</span>
+    <h1 class="hero-title">Bilal <span class="accent">Fraiha</span></h1>
+    <p class="hero-sub">Turning raw conversations into cultural movements. Creator of Dekka Podcast and the voice of Morocco's underground.</p>
+    <a href="#about" class="hero-cta">Discover My World &darr;</a>
+  </div>
+  <div class="scroll-indicator"><div class="scroll-line"></div></div>
+</section>
+
+<!-- Film Reel Gallery (Disruptive Element) -->
+<section class="film-reel-section" id="gallery">
+  <p class="section-label film-reel-label">The Director's Cut</p>
+  <h2 class="section-title film-reel-title">Behind the <span style="color:var(--accent);font-style:italic">Frames</span></h2>
+  <div class="film-strip">
+    <div class="film-perforation"></div>
+    <div class="reel-track">
+      <div class="reel-frame"><img src="1.png" alt="Bilal in studio"><div class="reel-frame-overlay"></div><span class="reel-frame-num">001</span></div>
+      <div class="reel-frame"><img src="2.png" alt="Bilal traveling"><div class="reel-frame-overlay"></div><span class="reel-frame-num">002</span></div>
+      <div class="reel-frame"><img src="3.png" alt="Bilal portrait"><div class="reel-frame-overlay"></div><span class="reel-frame-num">003</span></div>
+      <div class="reel-frame"><img src="4.png" alt="Bilal professional"><div class="reel-frame-overlay"></div><span class="reel-frame-num">004</span></div>
+      <div class="reel-frame"><img src="5.png" alt="Bilal lifestyle"><div class="reel-frame-overlay"></div><span class="reel-frame-num">005</span></div>
+      <!-- Duplicated for infinite scroll -->
+      <div class="reel-frame"><img src="1.png" alt="Bilal in studio"><div class="reel-frame-overlay"></div><span class="reel-frame-num">001</span></div>
+      <div class="reel-frame"><img src="2.png" alt="Bilal traveling"><div class="reel-frame-overlay"></div><span class="reel-frame-num">002</span></div>
+      <div class="reel-frame"><img src="3.png" alt="Bilal portrait"><div class="reel-frame-overlay"></div><span class="reel-frame-num">003</span></div>
+      <div class="reel-frame"><img src="4.png" alt="Bilal professional"><div class="reel-frame-overlay"></div><span class="reel-frame-num">004</span></div>
+      <div class="reel-frame"><img src="5.png" alt="Bilal lifestyle"><div class="reel-frame-overlay"></div><span class="reel-frame-num">005</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="reveal">
+    <p class="section-label">Who Is Bilal</p>
+    <h2 class="section-title">The Art of Making People <span style="color:var(--accent);font-style:italic">Talk</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-img-wrap reveal">
+      <img src="3.png" alt="Bilal Fraiha">
+      <div class="about-img-border"></div>
+    </div>
+    <div class="about-text reveal">
+      <h3>A Psychologist With a Microphone</h3>
+      <p>Unlike mainstream talk shows that rely on sensationalism, Bilal uses what his audience calls the <strong>"Dekka Therapy"</strong> format — creating an intense comfort zone where guests reveal stories they've never shared publicly.</p>
+      <p>No script, just flow. He follows the natural breadcrumbs of conversation, pulling raw, unprecedented life stories from highly guarded underground artists like Chaos333, Stormy, and Amine K.</p>
+      <p>He has created a blue ocean strategy in Morocco: he doesn't upload daily, he doesn't chase cheap drama. An upload from Bilal Fraiha is treated like an <em>event</em> by his fanbase.</p>
+      <div class="about-stats">
+        <div><div class="stat-num" id="statSubs">0</div><div class="stat-label">Subscribers</div></div>
+        <div><div class="stat-num" id="statEps">0</div><div class="stat-label">Episodes</div></div>
+        <div><div class="stat-num" id="statViews">0</div><div class="stat-label">Total Views</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Journey -->
+<section class="journey" id="journey">
+  <div class="reveal">
+    <p class="section-label">The Evolution</p>
+    <h2 class="section-title">From True Crime to <span style="color:var(--accent);font-style:italic">Cultural Icon</span></h2>
+  </div>
+  <div class="timeline reveal">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">Late 2021 — The Genesis</div>
+      <h3 class="timeline-heading">The Criminal Reaction Phase</h3>
+      <p class="timeline-desc">Bilal first stepped onto TikTok translating, analyzing, and editing international true-crime clips — specifically showcasing how criminals reacted in court the moment they were sentenced to life in prison. A small but engaged audience began to form.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2022 — The Pivot</div>
+      <h3 class="timeline-heading">Face to Camera</h3>
+      <p class="timeline-desc">Realizing his true talent was analyzing human behavior and speaking to people, he completely dropped the voiceover format to put himself in front of the camera, evolving into the street interviewer we know today.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2023 — The Studio</div>
+      <h3 class="timeline-heading">Birth of Dekka Podcast</h3>
+      <p class="timeline-desc">Partnering with Podcasty.ma, Bilal created a cinematic podcast experience — moody lighting, crisp multi-cam cuts, intentional close-ups on guests' micro-expressions. A new benchmark for indie production in North Africa.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">2024–Present — The Empire</div>
+      <h3 class="timeline-heading">StrongHive & Bilal Blil</h3>
+      <p class="timeline-desc">The ecosystem expanded: Bilal Blil late-night streams, the StrongHive community on Discord, and an elite circle of Moroccan creators pushing culture forward together.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Shows / Formats -->
+<section class="formats" id="shows">
+  <div class="reveal">
+    <p class="section-label">The Universe</p>
+    <h2 class="section-title">Content <span style="color:var(--accent);font-style:italic">Formats</span></h2>
+  </div>
+  <div class="formats-grid reveal">
+    <div class="format-card">
+      <div class="format-icon">🎙️</div>
+      <h3>Dekka Podcast</h3>
+      <p>The flagship. Long-form, cinematic interviews where Morocco's most fascinating minds open up in ways they never have before. Each episode is a cultural event.</p>
+      <a href="https://www.youtube.com/@bilalfraiha" target="_blank" rel="noopener" class="format-tag format-tag-link">Flagship Show ↗</a>
+    </div>
+    <div class="format-card has-photo">
+      <img src="6.png" alt="Bilal Blil Show — Principal Photo" class="card-photo">
+      <div class="card-body">
+        <div class="format-icon">🌙</div>
+        <h3>Bilal Blil</h3>
+        <p>Late-night interactive radio format. Discord voice channels open to the StrongHive community. Themes like "The biggest lie that changed your life" bring hundreds of anonymous callers sharing deeply personal stories.</p>
+        <a href="https://kick.com/morebilal" target="_blank" rel="noopener" class="format-tag format-tag-link">Live Stream ↗</a>
+      </div>
+    </div>
+    <div class="format-card">
+      <div class="format-icon">🐝</div>
+      <h3>StrongHive Community</h3>
+      <p>More than a fanbase — a movement. An active Discord ecosystem where young Moroccans connect, debate, and grow together under Bilal's guidance and mentorship.</p>
+      <a href="https://discord.com/invite/stronghive" target="_blank" rel="noopener" class="format-tag format-tag-link">Community ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Collaborators -->
+<section class="collab" id="circle">
+  <div class="reveal">
+    <p class="section-label">The Inner Circle</p>
+    <h2 class="section-title">Moroccan Creators <span style="color:var(--accent);font-style:italic">Universe</span></h2>
+    <p class="section-desc">Bilal has sat across from some of the most prominent and fascinating voices in the Moroccan digital scene — streamers, athletes, underground artists, entrepreneurs, and cultural figures. Each conversation is a window into a world rarely shown on camera.</p>
+  </div>
+  <div class="collab-list reveal">
+    <div class="collab-item">
+      <div><div class="collab-name">Streamers &amp; Live Content Creators</div><div class="collab-role">Deep collaborative sessions bridging entertainment, gaming culture, and social commentary</div></div>
+      <span class="collab-arrow">&rarr;</span>
+    </div>
+    <div class="collab-item">
+      <div><div class="collab-name">Underground Artists &amp; Musicians</div><div class="collab-role">Raw, unfiltered conversations pulling out stories never shared publicly — from the streets to the studio</div></div>
+      <span class="collab-arrow">&rarr;</span>
+    </div>
+    <div class="collab-item">
+      <div><div class="collab-name">Cultural &amp; Social Influencers</div><div class="collab-role">Debates on masculinity, identity, modern Moroccan society, and the digital generation</div></div>
+      <span class="collab-arrow">&rarr;</span>
+    </div>
+    <div class="collab-item">
+      <div><div class="collab-name">Entrepreneurs &amp; Visionaries</div><div class="collab-role">Candid dialogues on ambition, failure, and building something real in the North African landscape</div></div>
+      <span class="collab-arrow">&rarr;</span>
+    </div>
+  </div>
+</section>
+
+<!-- Production -->
+<section class="production" id="production">
+  <div class="reveal">
+    <p class="section-label">The Craft</p>
+    <h2 class="section-title">Cinematic <span style="color:var(--accent);font-style:italic">Production</span></h2>
+    <p class="section-desc" style="margin:0 auto;">Every episode is treated like a film set — not just content, but art.</p>
+  </div>
+  <div class="prod-features reveal">
+    <div class="prod-feature">
+      <div class="icon">🎬</div>
+      <h4>Multi-Cam</h4>
+      <p>Crisp multi-angle cuts that capture every micro-expression and reaction</p>
+    </div>
+    <div class="prod-feature">
+      <div class="icon">💡</div>
+      <h4>Moody Lighting</h4>
+      <p>Cinematic lighting design that sets the emotional tone for each conversation</p>
+    </div>
+    <div class="prod-feature">
+      <div class="icon">🎨</div>
+      <h4>Color Grading</h4>
+      <p>Film-grade color processing that gives Dekka its signature visual identity</p>
+    </div>
+    <div class="prod-feature">
+      <div class="icon">🔊</div>
+      <h4>Studio Audio</h4>
+      <p>Professional sound design ensuring crystal-clear intimate conversations</p>
+    </div>
+  </div>
+</section>
+
+<!-- Inside the StrongHive -->
+<section class="stronghive-section" id="stronghive">
+  <div class="stronghive-center-content reveal">
+    <p class="section-label">Community Movement</p>
+    <h2 class="section-title">Inside the <span class="accent">StrongHive</span></h2>
+    <p class="stronghive-sub">The Pulse of the Content — Home of the "Srada"</p>
+    <p class="stronghive-text">
+      A creator is only as strong as his community. Beyond the cinematic studio of the Dekka Podcast lies the StrongHive, a powerful, highly engaged digital tribe of hundreds of thousands of dedicated fans known as the Srada. Whether it's thousands calling in live for late-night Bilal Bel-Leil sessions or driving viral trends across the Moroccan web, the Srada are the backbone of the movement. This section is dedicated to the loyalty, the memes, and the community culture that brings the content to life.
+    </p>
+    
+    <div class="stronghive-logo-wrap" style="margin-bottom: 2.5rem;">
+      <div class="logo-container">
+        <img src="7.png?v=1.2" alt="Srada Logo" class="srada-logo">
+        <div class="logo-glow"></div>
+      </div>
+    </div>
+
+    <div class="stronghive-btn-wrap">
+      <a href="https://discord.com/invite/stronghive" target="_blank" rel="noopener" class="stronghive-btn">Join the Srada ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+  <div class="reveal">
+    <p class="section-label">Get in Touch</p>
+    <h2 class="section-title">Let's Connect &amp; <span style="color:var(--accent);font-style:italic">Collaborate</span></h2>
+    <p class="section-desc" style="margin:0 auto 2rem;">For collaborations, bookings, and business inquiries — find Bilal across all platforms.</p>
+
+    <!-- YouTube Channels -->
+    <p class="section-label" style="margin-bottom:1.2rem; letter-spacing:5px;">YouTube Channels</p>
+    <div class="yt-channels">
+      <a href="https://www.youtube.com/@EvenMoreBilal" target="_blank" rel="noopener" class="yt-channel-link" id="yt-bilalblil">
+        <div class="yt-icon-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent)"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </div>
+        <div class="yt-info">
+          <span class="yt-name">EvenMoreBilal</span>
+          <span class="yt-desc">Bilal Blil Show — Community &amp; Live Streams</span>
+        </div>
+        <span class="yt-arrow">→</span>
+      </a>
+      <a href="https://www.youtube.com/@MoreBilalNoFilter" target="_blank" rel="noopener" class="yt-channel-link" id="yt-vlogs">
+        <div class="yt-icon-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent)"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </div>
+        <div class="yt-info">
+          <span class="yt-name">MoreBilalNoFilter</span>
+          <span class="yt-desc">Vlogs — Raw &amp; Unfiltered</span>
+        </div>
+        <span class="yt-arrow">→</span>
+      </a>
+      <a href="https://www.youtube.com/@bilalfraiha" target="_blank" rel="noopener" class="yt-channel-link" id="yt-dekka">
+        <div class="yt-icon-wrap">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" style="color:var(--accent)"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </div>
+        <div class="yt-info">
+          <span class="yt-name">bilalfraiha</span>
+          <span class="yt-desc">Dekka Podcast — Flagship Interviews</span>
+        </div>
+        <span class="yt-arrow">→</span>
+      </a>
+    </div>
+
+
+    <!-- Social Links -->
+    <div class="contact-links" style="margin-top:2.5rem;">
+      <!-- Instagram -->
+      <a href="https://www.instagram.com/bilal.fraiha/?hl=fr" target="_blank" rel="noopener" class="contact-link" id="contact-instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        Instagram
+      </a>
+      <!-- Discord / StrongHive -->
+      <a href="https://discord.com/invite/stronghive" target="_blank" rel="noopener" class="contact-link" id="contact-discord">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/></svg>
+        StrongHive Discord
+      </a>
+      <!-- TikTok -->
+      <a href="https://tiktok.com/@bilalfraiha" target="_blank" rel="noopener" class="contact-link" id="contact-tiktok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.24 8.24 0 0 0 4.82 1.55V6.78a4.85 4.85 0 0 1-1.05-.09z"/></svg>
+        TikTok
+      </a>
+      <!-- Kick -->
+      <a href="https://kick.com/morebilal" target="_blank" rel="noopener" class="contact-link" id="contact-kick">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M3 2h3.5v7.5L11 2h4.5L10 9.5 16 22h-4.5l-4-8.5L5.5 16V22H2V2h1z"/><path d="M16.5 2H20v7.5L24 2h-3.5l-4 7.5V2z" opacity=".5"/></svg>
+        Kick
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2026 Bilal Fraiha. All rights reserved.</p>
+</footer>
+
+<script>
+// Loader
+window.addEventListener('load', () => {
+  setTimeout(() => document.getElementById('loader').classList.add('hidden'), 2000);
+});
+
+// Custom Cursor
+const dot = document.getElementById('cursorDot');
+const ring = document.getElementById('cursorRing');
+let mx = 0, my = 0, rx = 0, ry = 0;
+document.addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.left = mx - 4 + 'px'; dot.style.top = my - 4 + 'px'; });
+function animateRing() { rx += (mx - rx) * .15; ry += (my - ry) * .15; ring.style.left = rx - 20 + 'px'; ring.style.top = ry - 20 + 'px'; requestAnimationFrame(animateRing); }
+animateRing();
+document.querySelectorAll('a, button, .format-card, .collab-item, .reel-frame').forEach(el => {
+  el.addEventListener('mouseenter', () => ring.classList.add('hover'));
+  el.addEventListener('mouseleave', () => ring.classList.remove('hover'));
+});
+// Hide cursor on mobile
+if ('ontouchstart' in window) { dot.style.display = 'none'; ring.style.display = 'none'; }
+
+// Nav hide on scroll
+let lastScroll = 0;
+window.addEventListener('scroll', () => {
+  const st = window.pageYOffset;
+  document.getElementById('navbar').classList.toggle('hidden', st > lastScroll && st > 100);
+  lastScroll = st;
+});
+
+// Mobile menu
+document.getElementById('menuBtn').addEventListener('click', () => document.getElementById('mobileMenu').classList.toggle('active'));
+function closeMobile() { document.getElementById('mobileMenu').classList.remove('active'); }
+
+// Reveal on scroll
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: .15 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+// Counter animation
+function animateCounter(el, target, suffix = '') {
+  let current = 0;
+  const step = target / 60;
+  const timer = setInterval(() => {
+    current += step;
+    if (current >= target) { current = target; clearInterval(timer); }
+    if (target >= 1000000) el.textContent = (current / 1000000).toFixed(1) + 'M' + suffix;
+    else if (target >= 1000) el.textContent = Math.floor(current / 1000) + 'K' + suffix;
+    else el.textContent = Math.floor(current) + suffix;
+  }, 16);
+}
+const statsObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      animateCounter(document.getElementById('statSubs'), 500000, '+');
+      animateCounter(document.getElementById('statEps'), 150, '+');
+      animateCounter(document.getElementById('statViews'), 50000000, '+');
+      statsObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: .3 });
+const statsEl = document.querySelector('.about-stats');
+if (statsEl) statsObserver.observe(statsEl);
+</script>
+</body>
+</html>
